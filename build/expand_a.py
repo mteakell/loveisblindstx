@@ -150,11 +150,9 @@ E = {
  ]),
  ("After we leave", [
   "Operate each treatment a few times in the first week so it feels familiar. If anything stops "
-  "moving the way it did at the walkthrough, call the same team. Our Here-4-You guarantee covers "
-  "service visits at no cost for four years, and anything that does not match the approved "
-  "measurements is remade at no cost.",
-  "Keep your paperwork with the house records. The treatments carry a manufacturer's limited lifetime "
-  "warranty on factory defects, and our warranties transfer if you sell the home.",
+  "moving the way it did at the walkthrough, call the same team that installed it.",
+  "Keep your itemized quote with the house records so you know exactly what was installed in each "
+  "room.",
  ]),
 ]),
 

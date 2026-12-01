@@ -79,8 +79,8 @@ E = {
   "raising unevenly should be looked at before it is forced.",
  ]),
  ("When to call us", [
-  "If a shade will not hold its folds, raises crooked or has stopped working, our Here-4-You guarantee "
-  "covers service visits at no cost for four years. For older shades with "
+  "If a shade will not hold its folds, raises crooked or has stopped working, call the team that "
+  "installed it. For older shades with "
   "sun-damaged fabric, the consultation can look at a replacement with a liner that protects the new "
   "face fabric.",
  ]),
@@ -116,10 +116,9 @@ E = {
  ("Questions worth asking during the visit", [
   ["How long will each product take to arrive? The timeline is confirmed in writing on your quote.",
    "Who installs, and who do I call afterward? The team that measures is the team that installs.",
-   "What happens if something does not fit? Anything that does not match the approved measurements "
-   "is remade at no cost.",
-   "What is covered after installation? A manufacturer's limited lifetime warranty on factory "
-   "defects, four years of service visits at no cost, and warranties that transfer if you sell.",
+   "How is each window measured? Every opening is measured on site before anything is ordered.",
+   "Can I see samples in my own light? Yes. Samples come to your home so you can see them against "
+   "your trim and walls.",
    "How do I clean each treatment I am considering?"],
  ]),
  ("Plan enough time", [
