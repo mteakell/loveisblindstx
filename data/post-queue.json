@@ -406,7 +406,7 @@
   "desc": "Cloth blinds are fabric shades: roller, Roman, cellular, dual and woven. How each one handles light, privacy and heat, and which rooms each suits.",
   "date": "2026-12-08",
   "img": "/images/lib/roman-shades-roman-shades-031-jpg.webp",
-  "published": false
+  "published": true
  },
  {
   "slug": "pet-friendly-blinds-scratch-resistant",
@@ -414,6 +414,6 @@
   "desc": "The best blinds for homes with dogs and cats: scratch-resistant faux wood, plantation shutters, cordless and motorized lifts, and pet cleanup tips.",
   "date": "2026-12-08",
   "img": "/images/lib/shutters-shutters-058-jpg.webp",
-  "published": false
+  "published": true
  }
 ]
