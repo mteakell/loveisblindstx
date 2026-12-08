@@ -17,6 +17,8 @@ def run():
     today = datetime.date.today().isoformat()
     urls, skipped = [], []
     for f in sorted(glob.glob("*.html") + glob.glob("*/*.html")):
+        if " " in f:
+            continue  # macOS/iCloud duplicates ("page 2.html") are gitignored and never deployed
         u = "/" if f == "index.html" else "/" + f[:-5]
         u = u.replace("/index", "") or "/"
         s = open(f).read()
