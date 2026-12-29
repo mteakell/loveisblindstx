@@ -1,0 +1,16 @@
+{
+ "_source": "Public Google Maps listing 'Love Is Blinds', 34001 Lynnwood Ct, Magnolia, TX 77354 (place id ChIJ_ftrvOspR4YRXVTw4m0scQE), read 2026-12-29. Review text verbatim; 'posted' dates are approximate, worked back from Google's relative dates (a week ago, 2 weeks ago); names shortened to first name and last initial as on /reviews. Kept out of data/gbp-ratings.json because the statewide totals are a 2026-09-02 snapshot.",
+ "as_of": "2026-12-29",
+ "rating": 5.0,
+ "count": 7,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Love+Is+Blinds+Magnolia+TX&query_place_id=ChIJ_ftrvOspR4YRXVTw4m0scQE",
+ "reviews": [
+  {"name": "Erricka M.", "rating": 5, "posted": "2026-12-29", "quote": "Great communication! Wonderful to work with."},
+  {"name": "Becca B.", "rating": 5, "posted": "2026-12-28", "quote": "Love Is Blinds is a great company to work with for your window treatment needs. They offer high quality products and had a ton of options, especially the Roller Shades. They were prompt with their communication and went above and beyond. Thank you love is blinds. The Mullins"},
+  {"name": "Peter J.", "rating": 5, "posted": "2026-12-22", "quote": "Love Is Blinds is an amazing company. They were super easy to work with and really take care of their customers. They offer quality products, especially their Roller Shades, which look awesome. Highly recommend them if you are looking to upgrade your window coverings."},
+  {"name": "Arnold B.", "rating": 5, "posted": "2026-12-15", "quote": "Zeke with Love is Blinds came out and got us hooked up with blinds in our office here in Tomball, I recommend using this company if you want quality and service."},
+  {"name": "John K.", "rating": 5, "posted": "2026-12-15", "quote": "Zeke is incredible. He\u2019s very responsive, professional, and works hard! Couldn\u2019t recommend him any higher!"},
+  {"name": "Cody M.", "rating": 5, "posted": "2026-12-15", "quote": "Love Is Blinds is awesome! They came out, were prompt with their communication, measured for our custom Roller Shades, and has such a quality product. They have been truly amazing to work with. I definitely recommend them!"},
+  {"name": "Corey Y.", "rating": 5, "posted": "2026-12-08", "quote": "I had a really great experience with Love Is Blinds. They have awesome products, plenty of options to fit different budgets, and the turnaround time was quicker than I expected. The owner is super friendly and helpful. They took the time to answer questions, go over different options, and help me figure out what would work best. You never feel pressured, and you can tell they genuinely want you to be happy with what you choose."}
+ ]
+}
