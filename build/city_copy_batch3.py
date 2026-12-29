@@ -195,7 +195,7 @@ dict(
 # ---------------------------------------------------------------------------
 dict(
  slug="grapevine-tx", label="Grapevine",
- desc="Plantation shutters, solar shades and motorized shades for Grapevine, TX sunrooms, breakfast rooms and rooms facing the pool. Call (817) 562-9262.",
+ desc="Plantation shutters, solar shades and motorized shades for Grapevine, TX sunrooms, breakfast rooms and rooms facing the pool. Call (682) 452-1181.",
  lead="A room with glass on three sides gets sun from morning to evening. In Grapevine sunrooms, breakfast rooms and pool-facing living rooms, we plan each wall of glass separately.",
  hero=("shutters-shutters-love-05-jpg",
        "Sunroom with white plantation shutters on a row of tall windows and a door, louvers open to a pool outside"),
