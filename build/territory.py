@@ -47,6 +47,13 @@ HOUSTON = {'north-houston-tx',
            'montgomery-tx', 'willis-tx', 'pinehurst-tx', 'stagecoach-tx', 'hockley-tx',
            'waller-tx', 'prairie-view-tx', 'shenandoah-tx', 'oak-ridge-north-tx'}
 
+# Dec 29 2026 coverage cities (Maddie: "add more coverage"); each city takes the number of the
+# nearest verified Google profile in its group (build/coverage_plan.json). DFW cities need no entry.
+NORTH |= {'wylie-tx', 'princeton-tx', 'anna-tx', 'denison-tx', 'garland-tx', 'lucas-tx', 'little-elm-tx', 'university-park-tx', 'rowlett-tx', 'fairview-tx', 'van-alstyne-tx', 'addison-tx', 'murphy-tx', 'richardson-tx', 'allen-tx', 'melissa-tx', 'sachse-tx', 'carrollton-tx', 'rockwall-tx', 'the-colony-tx'}
+AUSTIN |= {'hutto-tx', 'liberty-hill-tx', 'pflugerville-tx', 'cedar-park-tx', 'leander-tx'}
+WACO |= {'red-oak-tx', 'hewitt-tx', 'midlothian-tx', 'woodway-tx', 'ennis-tx'}
+CEDARCREEK |= {'mabank-tx', 'seven-points-tx'}
+
 TERRITORIES = {
  "north": {"key":"north","name":"North Texas","brand":"Love Is Blinds North Texas",
    "leads":["Jake Wade","Jonathan Arosemena"],

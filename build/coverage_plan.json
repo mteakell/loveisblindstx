@@ -1,0 +1,662 @@
+[
+ {
+  "label": "Haslet",
+  "slug": "haslet-tx",
+  "lat": 32.9744,
+  "lng": -97.3483,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Keller",
+  "miles": 7.7,
+  "phone": "8179693372",
+  "hero": [
+   "roller-shades-roller-shades-049-jpg",
+   "Light roller shade mounted above a window and lowered over it, two stained glass panels showing through the fabric"
+  ]
+ },
+ {
+  "label": "Saginaw",
+  "slug": "saginaw-tx",
+  "lat": 32.8601,
+  "lng": -97.3639,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Keller",
+  "miles": 9.3,
+  "phone": "8179693372",
+  "hero": [
+   "shutters-shutters-012-jpg",
+   "Empty room under a vaulted ceiling with white shutters on a wide window and two smaller windows, wood floors throughout"
+  ]
+ },
+ {
+  "label": "Watauga",
+  "slug": "watauga-tx",
+  "lat": 32.8579,
+  "lng": -97.2547,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Keller",
+  "miles": 5.2,
+  "phone": "8179693372",
+  "hero": [
+   "honeycomb-shades-honeycomb-shades-019-jpg",
+   "Three tall windows under a vaulted ceiling with cellular shades lowered from the top, leaving the upper glass open"
+  ]
+ },
+ {
+  "label": "Mansfield",
+  "slug": "mansfield-tx",
+  "lat": 32.5635,
+  "lng": -97.142,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Arlington",
+  "miles": 12.1,
+  "phone": "8176970553",
+  "hero": [
+   "honeycomb-shades-honeycomb-shades-025-jpg",
+   "Dining room with a long table and window seat, a light cellular shade lowered on one large window and the other open to the trees"
+  ]
+ },
+ {
+  "label": "Kennedale",
+  "slug": "kennedale-tx",
+  "lat": 32.6468,
+  "lng": -97.2258,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Fort Worth",
+  "miles": 8.8,
+  "phone": "8176178826",
+  "hero": [
+   "exterior-patio-shades-exterior-patio-shades-035-jpg",
+   "Corner of a covered patio with a tan exterior shade lowered beside a cedar post and a closed umbrella"
+  ]
+ },
+ {
+  "label": "Burleson",
+  "slug": "burleson-tx",
+  "lat": 32.5421,
+  "lng": -97.3208,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Fort Worth",
+  "miles": 12.7,
+  "phone": "8176178826",
+  "hero": [
+   "blinds-blinds-016-jpg",
+   "Three windows with white blinds under a wood-paneled tray ceiling, the blinds raised to show a green yard"
+  ]
+ },
+ {
+  "label": "Crowley",
+  "slug": "crowley-tx",
+  "lat": 32.5784,
+  "lng": -97.3586,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Fort Worth",
+  "miles": 10.2,
+  "phone": "8176178826",
+  "hero": [
+   "honeycomb-shades-honeycomb-shades-009-jpg",
+   "Bedroom with a light cellular shade lowered on a navy-trimmed window under a patterned fabric top treatment"
+  ]
+ },
+ {
+  "label": "Benbrook",
+  "slug": "benbrook-tx",
+  "lat": 32.6732,
+  "lng": -97.4606,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Fort Worth",
+  "miles": 7.6,
+  "phone": "8176178826",
+  "hero": [
+   "panel-track-shades-panel-track-shades-001-jpg",
+   "Dining room with fabric panels drawn across a sliding glass door beside a dining table"
+  ]
+ },
+ {
+  "label": "Azle",
+  "slug": "azle-tx",
+  "lat": 32.8976,
+  "lng": -97.5438,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Fort Worth",
+  "miles": 16.6,
+  "phone": "8176178826",
+  "hero": [
+   "roman-shades-roman-shades-005-jpg",
+   "Light roman shade lowered on a bedroom window beside a lamp on a nightstand"
+  ]
+ },
+ {
+  "label": "Aledo",
+  "slug": "aledo-tx",
+  "lat": 32.698,
+  "lng": -97.604,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Weatherford",
+  "miles": 12.0,
+  "phone": "8177749493",
+  "hero": [
+   "woven-wood-shades-woven-wood-shades-034-jpg",
+   "Dining room with a woven wood shade on a window looking out to water and trees"
+  ]
+ },
+ {
+  "label": "Corinth",
+  "slug": "corinth-tx",
+  "lat": 33.154,
+  "lng": -97.0647,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Denton",
+  "miles": 4.6,
+  "phone": "9402040142",
+  "hero": [
+   "woven-wood-shades-woven-wood-shades-011-jpg",
+   "Woven wood shade raised partway on a kitchen window between two green cabinets above the sink"
+  ]
+ },
+ {
+  "label": "Highland Village",
+  "slug": "highland-village-tx",
+  "lat": 33.0918,
+  "lng": -97.0467,
+  "group": "dfw",
+  "territory": "dfw",
+  "profile": "Denton",
+  "miles": 8.6,
+  "phone": "9402040142",
+  "hero": [
+   "woven-wood-shades-woven-wood-shades-026-jpg",
+   "Stone-walled room with a woven wood shade lowered on a small window beside a sink"
+  ]
+ },
+ {
+  "label": "Carrollton",
+  "slug": "carrollton-tx",
+  "lat": 32.9515,
+  "lng": -96.9034,
+  "group": "north",
+  "territory": "north",
+  "profile": "Irving",
+  "miles": 6.5,
+  "phone": "9729475677",
+  "hero": [
+   "roman-shades-roman-shades-024-jpg",
+   "White kitchen with a striped fabric shade lowered on the window above the sink"
+  ]
+ },
+ {
+  "label": "Addison",
+  "slug": "addison-tx",
+  "lat": 32.9601,
+  "lng": -96.83,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 4.5,
+  "phone": "4697079424",
+  "hero": [
+   "exterior-patio-shades-exterior-patio-shades-025-jpg",
+   "Covered patio with brick columns, a wood ceiling and seating, open to a green yard"
+  ]
+ },
+ {
+  "label": "Richardson",
+  "slug": "richardson-tx",
+  "lat": 32.9482,
+  "lng": -96.7297,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 6.1,
+  "phone": "4697079424",
+  "hero": [
+   "banded-shades-banded-shades-007-jpg",
+   "Kitchen with a two-story wall of windows, white banded shades lowered on the upper and lower rows"
+  ]
+ },
+ {
+  "label": "University Park",
+  "slug": "university-park-tx",
+  "lat": 32.8551,
+  "lng": -96.7919,
+  "group": "north",
+  "territory": "north",
+  "profile": "Highland Park",
+  "miles": 1.5,
+  "phone": "4697153316",
+  "hero": [
+   "banded-shades-banded-shades-012-jpg",
+   "Dining area with two windows covered by white banded shades, stripes offset for privacy"
+  ]
+ },
+ {
+  "label": "Allen",
+  "slug": "allen-tx",
+  "lat": 33.1032,
+  "lng": -96.6706,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 9.2,
+  "phone": "4697079424",
+  "hero": [
+   "roller-shades-roller-shades-016-jpg",
+   "Bedroom with a four-poster bed and a shade lowered on a tall arched-top window"
+  ]
+ },
+ {
+  "label": "Fairview",
+  "slug": "fairview-tx",
+  "lat": 33.1578,
+  "lng": -96.6318,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 13.5,
+  "phone": "4697079424",
+  "hero": [
+   "honeycomb-shades-honeycomb-shades-013-jpg",
+   "Arched-top window with patterned drapery panels on an iron rod and a light cellular shade lowered below the arch"
+  ]
+ },
+ {
+  "label": "Lucas",
+  "slug": "lucas-tx",
+  "lat": 33.0843,
+  "lng": -96.5767,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 13.4,
+  "phone": "4697079424",
+  "hero": [
+   "smart-drapes-smart-drapes-love-01-jpg",
+   "Bedroom with full-length cream drapery closed across a wall of windows"
+  ]
+ },
+ {
+  "label": "The Colony",
+  "slug": "the-colony-tx",
+  "lat": 33.089,
+  "lng": -96.8864,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 7.2,
+  "phone": "4697079424",
+  "hero": [
+   "roman-shades-roman-shades-001-jpg",
+   "Bedroom with a white roman shade lowered on a window above a nightstand and lamp"
+  ]
+ },
+ {
+  "label": "Little Elm",
+  "slug": "little-elm-tx",
+  "lat": 33.1626,
+  "lng": -96.9375,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 13.0,
+  "phone": "4697079424",
+  "hero": [
+   "shutters-shutters-005-jpg",
+   "Guest bedroom with a wooden bed and white shutters on a tall window beside it"
+  ]
+ },
+ {
+  "label": "Anna",
+  "slug": "anna-tx",
+  "lat": 33.3497,
+  "lng": -96.5547,
+  "group": "north",
+  "territory": "north",
+  "profile": "Celina",
+  "miles": 13.6,
+  "phone": "9728469683",
+  "hero": [
+   "smart-drapes-smart-drapes-014-jpg",
+   "Tall wall of glass under open clerestory windows with light vertical fabric panels drawn across it"
+  ]
+ },
+ {
+  "label": "Melissa",
+  "slug": "melissa-tx",
+  "lat": 33.2862,
+  "lng": -96.5722,
+  "group": "north",
+  "territory": "north",
+  "profile": "Celina",
+  "miles": 12.6,
+  "phone": "9728469683",
+  "hero": [
+   "roller-shades-roller-shades-005-jpg",
+   "Two windows with light roller shades lowered partway over a deep window seat, a brick wall outside"
+  ]
+ },
+ {
+  "label": "Princeton",
+  "slug": "princeton-tx",
+  "lat": 33.1801,
+  "lng": -96.498,
+  "group": "north",
+  "territory": "north",
+  "profile": "Celina",
+  "miles": 19.3,
+  "phone": "9728469683",
+  "hero": [
+   "banded-shades-banded-shades-013-jpg",
+   "Bedroom with two banded shades lowered on side-by-side windows above a wood dresser and a table lamp"
+  ]
+ },
+ {
+  "label": "Van Alstyne",
+  "slug": "van-alstyne-tx",
+  "lat": 33.422,
+  "lng": -96.5765,
+  "group": "north",
+  "territory": "north",
+  "profile": "Celina",
+  "miles": 14.1,
+  "phone": "9728469683",
+  "hero": [
+   "shutters-shutters-008-jpg",
+   "Empty room with a lantern pendant and white plantation shutters on a wide window, louvers open"
+  ]
+ },
+ {
+  "label": "Denison",
+  "slug": "denison-tx",
+  "lat": 33.7557,
+  "lng": -96.5367,
+  "group": "north",
+  "territory": "north",
+  "profile": "Sherman",
+  "miles": 7.7,
+  "phone": "9032268817",
+  "hero": [
+   "roller-shades-roller-shades-004-jpg",
+   "Round dining table under a lantern light, light roller shades lowered partway on a row of windows under a wood ceiling"
+  ]
+ },
+ {
+  "label": "Garland",
+  "slug": "garland-tx",
+  "lat": 32.9126,
+  "lng": -96.6389,
+  "group": "north",
+  "territory": "north",
+  "profile": "Highland Park",
+  "miles": 10.4,
+  "phone": "4697153316",
+  "hero": [
+   "shutters-shutters-007-jpg",
+   "Dining room with a round table and white plantation shutters on the window behind it, a glass-paneled door to the right"
+  ]
+ },
+ {
+  "label": "Rockwall",
+  "slug": "rockwall-tx",
+  "lat": 32.8923,
+  "lng": -96.4067,
+  "group": "north",
+  "territory": "north",
+  "profile": "Highland Park",
+  "miles": 22.7,
+  "phone": "4697153316",
+  "hero": [
+   "exterior-patio-shades-exterior-patio-shades-010-jpg",
+   "Outdoor kitchen under a wood slat pergola with an exterior shade lowered beside a brick wall and an umbrella"
+  ]
+ },
+ {
+  "label": "Wylie",
+  "slug": "wylie-tx",
+  "lat": 33.0152,
+  "lng": -96.5388,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 14.8,
+  "phone": "4697079424",
+  "hero": [
+   "woven-wood-shades-woven-wood-shades-024-jpg",
+   "Woven shade lowered over a deep-set window in a dark stone wall, daylight filtering through the weave"
+  ]
+ },
+ {
+  "label": "Murphy",
+  "slug": "murphy-tx",
+  "lat": 33.0151,
+  "lng": -96.613,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 10.5,
+  "phone": "4697079424",
+  "hero": [
+   "shutters-shutters-009-jpg",
+   "Empty room with white shutters on a window beside a pair of glass French doors, a lantern light overhead"
+  ]
+ },
+ {
+  "label": "Sachse",
+  "slug": "sachse-tx",
+  "lat": 32.9762,
+  "lng": -96.5953,
+  "group": "north",
+  "territory": "north",
+  "profile": "Plano",
+  "miles": 11.9,
+  "phone": "4697079424",
+  "hero": [
+   "smart-drapes-smart-drapes-008-jpg",
+   "Bedroom with a wood plank ceiling, cream drapery hung along a wall of windows and woven shades on a window and a glass door"
+  ]
+ },
+ {
+  "label": "Rowlett",
+  "slug": "rowlett-tx",
+  "lat": 32.9029,
+  "lng": -96.5639,
+  "group": "north",
+  "territory": "north",
+  "profile": "Highland Park",
+  "miles": 14.1,
+  "phone": "4697153316",
+  "hero": [
+   "blinds-blinds-015-jpg",
+   "Kitchen with white cabinets and white blinds on the window beside the sink"
+  ]
+ },
+ {
+  "label": "Cedar Park",
+  "slug": "cedar-park-tx",
+  "lat": 30.5217,
+  "lng": -97.8278,
+  "group": "central",
+  "territory": "austin",
+  "profile": "Austin",
+  "miles": 5.4,
+  "phone": "5128868604",
+  "hero": [
+   "banded-shades-banded-shades-014-jpg",
+   "Three white banded shades lowered side by side across a wide glass door"
+  ]
+ },
+ {
+  "label": "Leander",
+  "slug": "leander-tx",
+  "lat": 30.5736,
+  "lng": -97.8567,
+  "group": "central",
+  "territory": "austin",
+  "profile": "Austin",
+  "miles": 9.4,
+  "phone": "5128868604",
+  "hero": [
+   "honeycomb-shades-honeycomb-shades-017-jpg",
+   "Three windows with light cellular shades lowered and a thin line of daylight showing at the edges of each"
+  ]
+ },
+ {
+  "label": "Liberty Hill",
+  "slug": "liberty-hill-tx",
+  "lat": 30.6649,
+  "lng": -97.9225,
+  "group": "central",
+  "territory": "austin",
+  "profile": "Georgetown",
+  "miles": 13.5,
+  "phone": "7372576722",
+  "hero": [
+   "smart-drapes-smart-drapes-007-jpg",
+   "Bedroom under a wood-beamed ceiling with cream drapery drawn across a wall and a shade on the window beside it"
+  ]
+ },
+ {
+  "label": "Pflugerville",
+  "slug": "pflugerville-tx",
+  "lat": 30.4394,
+  "lng": -97.62,
+  "group": "central",
+  "territory": "austin",
+  "profile": "Round Rock",
+  "miles": 5.9,
+  "phone": "5126413922",
+  "hero": [
+   "woven-wood-shades-woven-wood-shades-031-jpg",
+   "Bedroom with a cane headboard and woven wood shades raised partway on two windows beside the bed"
+  ]
+ },
+ {
+  "label": "Hutto",
+  "slug": "hutto-tx",
+  "lat": 30.5428,
+  "lng": -97.5469,
+  "group": "central",
+  "territory": "austin",
+  "profile": "Round Rock",
+  "miles": 8.2,
+  "phone": "5126413922",
+  "hero": [
+   "roman-shades-roman-shades-004-jpg",
+   "Bedroom window with a white roman shade raised partway above a bedside lamp"
+  ]
+ },
+ {
+  "label": "Hewitt",
+  "slug": "hewitt-tx",
+  "lat": 31.4623,
+  "lng": -97.1957,
+  "group": "central",
+  "territory": "waco",
+  "profile": "Waco",
+  "miles": 4.4,
+  "phone": "2542325744",
+  "hero": [
+   "exterior-patio-shades-exterior-patio-shades-005-jpg",
+   "Patio under a wood slat overhang with a tall exterior shade lowered beside a brick wall"
+  ]
+ },
+ {
+  "label": "Woodway",
+  "slug": "woodway-tx",
+  "lat": 31.5059,
+  "lng": -97.2051,
+  "group": "central",
+  "territory": "waco",
+  "profile": "Waco",
+  "miles": 1.4,
+  "phone": "2542325744",
+  "hero": [
+   "smart-drapes-smart-drapes-009-jpg",
+   "Bedroom with a sliding glass door open to a lawn and the lake, cream drapery at the door and woven wood shades on a window and a side door"
+  ]
+ },
+ {
+  "label": "Midlothian",
+  "slug": "midlothian-tx",
+  "lat": 32.4824,
+  "lng": -96.9944,
+  "group": "central",
+  "territory": "waco",
+  "profile": "Waxahachie",
+  "miles": 10.6,
+  "phone": "4699728287",
+  "hero": [
+   "blinds-blinds-009-jpg",
+   "White kitchen with white blinds lowered on a wide window above the sink"
+  ]
+ },
+ {
+  "label": "Red Oak",
+  "slug": "red-oak-tx",
+  "lat": 32.5144,
+  "lng": -96.8067,
+  "group": "central",
+  "territory": "waco",
+  "profile": "Waxahachie",
+  "miles": 8.9,
+  "phone": "4699728287",
+  "hero": [
+   "blinds-blinds-007-jpg",
+   "Coffee bar with dark wood cabinets and white blinds on the window above the counter"
+  ]
+ },
+ {
+  "label": "Ennis",
+  "slug": "ennis-tx",
+  "lat": 32.3293,
+  "lng": -96.6253,
+  "group": "central",
+  "territory": "waco",
+  "profile": "Waxahachie",
+  "miles": 13.7,
+  "phone": "4699728287",
+  "hero": [
+   "roman-shades-roman-shades-006-jpg",
+   "White roman shade lowered partway over a window with trees outside, a lamp on the desk below"
+  ]
+ },
+ {
+  "label": "Mabank",
+  "slug": "mabank-tx",
+  "lat": 32.3665,
+  "lng": -96.1008,
+  "group": "central",
+  "territory": "cedarcreek",
+  "profile": "Gun Barrel City",
+  "miles": 3.1,
+  "phone": "4304445359",
+  "hero": [
+   "exterior-patio-shades-exterior-patio-shades-030-jpg",
+   "Covered back patio of a white brick house with a dark exterior shade lowered across the opening"
+  ]
+ },
+ {
+  "label": "Seven Points",
+  "slug": "seven-points-tx",
+  "lat": 32.3209,
+  "lng": -96.2134,
+  "group": "central",
+  "territory": "cedarcreek",
+  "profile": "Gun Barrel City",
+  "miles": 4.5,
+  "phone": "4304445359",
+  "hero": [
+   "roller-shades-roller-shades-042-jpg",
+   "Bedroom with a cream roller shade raised partway on a glass door that opens to the backyard"
+  ]
+ }
+]
