@@ -22,7 +22,8 @@ and structured data are unaffected. CallRail swap.js only swaps (682)
   python3 build/local_phone.py              # all three
   python3 build/local_phone.py static js inject
 """
-import collections, glob, hashlib, json, os, re, sys
+import collections, glob, hashlib, html, json, os, re, sys
+e = lambda t: html.escape(t, quote=True)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -92,7 +93,8 @@ JS = r"""/* Local phone in the header: closest Google profile number by visitor 
    Built by build/local_phone.py from data/tx.json. Leaves the header alone when the
    page already shows a local number, or when the visitor is outside MAX miles. */
 (function(){
-var MAIN="__MAIN__",MAX=__MAX__,P=__POINTS__;
+var MAIN="__MAIN__",MAX=__MAX__,P=__POINTS__,C=__CITIES__;
+try{var st=document.createElement("style");st.textContent=__CSS__;document.head.appendChild(st)}catch(e){}
 var links=[].slice.call(document.querySelectorAll('.topbar a[href^="tel:"],.site-header a[href^="tel:"]'));
 function dg(s){return String(s||"").replace(/\D/g,"").slice(-10)}
 if(!links.length||links.some(function(a){return dg(a.getAttribute("href"))!==MAIN}))return;
@@ -103,7 +105,15 @@ function pick(g){
   if(!g||(g.country&&g.country!=="US")||typeof g.lat!=="number"||typeof g.lng!=="number")return null;
   var best=null,bd=1e9;
   for(var i=0;i<P.length;i++){var d=mi(g.lat,g.lng,P[i][0],P[i][1]);if(d<bd){bd=d;best=P[i][2]}}
-  return bd<=MAX?best:null}
+  if(bd>MAX)return null;
+  var lab=null,ld=1e9;
+  for(var j=0;j<C.length;j++){var e=mi(g.lat,g.lng,C[j][0],C[j][1]);if(e<ld){ld=e;lab=C[j][2]}}
+  return [best,lab]}
+function label(city){
+  var tb=document.querySelector(".topbar .tb-right"),np=document.querySelector(".nav-phone .ph-text");
+  if(tb&&!tb.querySelector(".tb-city")){var a=document.createElement("span");a.className="tb-city";a.textContent="Serving "+city;tb.appendChild(a)}
+  if(np&&!np.parentNode.classList.contains("ph-stack")){var w=document.createElement("span");w.className="ph-stack";
+    np.parentNode.insertBefore(w,np);w.appendChild(np);var b=document.createElement("span");b.className="ph-city";b.textContent="Serving "+city;w.appendChild(b)}}
 function apply(ph){
   var old=f(MAIN),nu=f(ph);
   links.forEach(function(a){
@@ -112,7 +122,7 @@ function apply(ph){
     while((n=w.nextNode())){if(n.nodeValue.indexOf(old)>-1)n.nodeValue=n.nodeValue.replace(old,nu)}
   });
   document.documentElement.setAttribute("data-local-phone",ph)}
-function go(g){var ph=pick(g);if(ph&&ph!==MAIN)apply(ph)}
+function go(g){var r=pick(g);if(r&&r[0]&&r[0]!==MAIN){apply(r[0]);if(r[1])label(r[1])}}
 var K="lib-geo-v1",c=null;
 try{c=JSON.parse(sessionStorage.getItem(K)||"null")}catch(e){}
 if(c){go(c);return}
@@ -121,6 +131,16 @@ fetch("/api/geo",{credentials:"same-origin"}).then(function(r){return r.ok?r.jso
   if(!g)return;try{sessionStorage.setItem(K,JSON.stringify(g))}catch(e){}go(g)}).catch(function(){});
 })();
 """
+
+
+# Styles ship inside the script: /css/* is served immutable for a year, so a CSS edit
+# would not reach returning visitors.
+CSS = (".topbar .tb-right{line-height:1.3}"
+       ".tb-city{display:block;font-size:11px;font-weight:600;opacity:.8;letter-spacing:.01em}"
+       ".nav-phone .ph-stack{display:inline-flex;flex-direction:column;line-height:1.15}"
+       ".nav-phone .ph-city{font-size:11px;font-weight:600;color:var(--ink-muted,#67737C)}"
+       "@media (min-width:881px){.tb-city{display:none}}"
+       "@media (max-width:880px){.topbar .tb-right{text-align:center}}")
 
 
 def points():
@@ -138,8 +158,12 @@ def points():
 
 def js():
     os.makedirs("js", exist_ok=True)
+    cities = [[round(c["lat"], 4), round(c["lng"], 4), c["label"] + ", TX"]
+              for c in json.load(open("data/tx.json"))["cities"] if c.get("lat") is not None]
     src = (JS.replace("__MAIN__", MAIN).replace("__MAX__", str(MAX_MILES))
-           .replace("__POINTS__", json.dumps(points(), separators=(",", ":"))))
+           .replace("__POINTS__", json.dumps(points(), separators=(",", ":")))
+           .replace("__CITIES__", json.dumps(cities, separators=(",", ":")))
+           .replace("__CSS__", json.dumps(CSS)))
     open("js/local-phone.js", "w", encoding="utf-8").write(src)
     os.makedirs("api", exist_ok=True)
     open("api/geo.js", "w", encoding="utf-8").write(
@@ -174,6 +198,36 @@ def inject():
     print(f"inject: {n} files")
 
 
+# --------------------------------------------------------------------------- labels
+def labels():
+    """'Serving <City>, TX' in small text under the header number on pages with a local number."""
+    cities = {c["slug"]: c["label"] for c in json.load(open("data/tx.json"))["cities"]}
+    done = 0
+    for f in pages():
+        n = f[:-5]
+        if "/" in n or not n.endswith("-tx"):
+            continue
+        slug = next((c for c in cities if n == c or n.endswith("-" + c)), None)
+        if not slug:
+            continue
+        city = e(cities[slug] + ", TX")
+
+        def fix(s):
+            head, sep, rest = s.partition("</header>")
+            if f'href="tel:+1{MAIN}"' in head.split('class="tb-right"', 1)[-1][:200]:
+                return s                     # header still statewide: the script handles it
+            head = re.sub(r'<span class="tb-city">[^<]*</span>', "", head)
+            head = re.sub(r'<span class="ph-stack">(<span class="ph-text">[^<]*</span>)<span class="ph-city">[^<]*</span></span>',
+                          r"\1", head)
+            head = re.sub(r'(<span class="tb-right">Call <a href="tel:[^"]+">[^<]+</a>)(</span>)',
+                          rf'\1<span class="tb-city">Serving {city}</span>\2', head, count=1)
+            head = re.sub(r'(<span class="ph-text">[^<]+</span>)(</a>)',
+                          rf'<span class="ph-stack">\1<span class="ph-city">Serving {city}</span></span>\2', head, count=1)
+            return head + sep + rest
+        done += rw(f, fix)
+    print(f"labels: {done} pages labeled")
+
+
 if __name__ == "__main__":
-    for part in sys.argv[1:] or ["static", "js", "inject"]:
-        {"static": static, "js": js, "inject": inject}[part]()
+    for part in sys.argv[1:] or ["static", "labels", "js", "inject"]:
+        {"static": static, "labels": labels, "js": js, "inject": inject}[part]()
