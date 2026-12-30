@@ -34,13 +34,20 @@ CONTACT = (f'<p>Love Is Blinds Texas<br>{ADDRESS}<br>'
            f'<a href="mailto:{EMAIL}">{EMAIL}</a><br>'
            f'<a href="tel:{TEL}">{PHONE}</a></p>')
 
+PRIV_UPDATED = "December 30, 2026"
+
+# Dec 30 2026: rewritten against what every page loads (build/tags.py, js/local-phone.js,
+# venbit.com/m.js read Dec 30). Adds the nearest-location phone lookup, what Venbit's script
+# reads (form contact fields, interaction type, visitor ID in browser storage, ad click IDs),
+# the chat recording notice, CallRail's cookies and number swap, Google Fonts, third parties
+# that can follow a browser across sites, and Do Not Track / GPC (CalOPPA disclosures).
 PRIVACY = f"""<p class="lead">This policy explains what information loveisblindstx.com collects, what it
 is used for, and which services handle it. It is written to match what the site actually runs.</p>
 
 <h2>Who we are</h2>
 <p>Love Is Blinds Texas is a group of locally owned Love Is Blinds locations serving DFW, North Texas,
-Dallas, Waco, Austin and the Cedar Creek Lake area, sharing this website. When you contact us, your
-request goes to the location that serves your city.</p>
+Dallas, Waco, Austin, the Cedar Creek Lake area and North Houston, sharing this website. When you contact
+us, your request goes to the location that serves your city.</p>
 
 <h2>Information you give us</h2>
 <ul>
@@ -49,46 +56,78 @@ ZIP code, the products you are interested in, and anything you choose to write i
 <li><strong>Phone calls:</strong> when you call a number shown on this site, our call tracking service
 records your phone number, the time and length of the call, and which page or ad led to the call.
 Calls may be recorded for quality and training.</li>
-<li><strong>Website chat:</strong> if you use the chat assistant on the site, the messages you type are
-collected so we can answer you.</li>
+<li><strong>Website chat:</strong> chats on this site are recorded. If you use the chat assistant, the
+messages you type are stored by Venbit, which runs the chat, and shared with us to answer you and follow
+up on your request.</li>
 </ul>
 
 <h2>Information collected automatically</h2>
-<p>Like most websites, this site collects standard usage information: the pages you visit, how you
-arrived (for example a search or an ad), your device and browser type, and your approximate location
-based on your IP address. This is collected through the analytics and advertising tools listed below,
-some of which use cookies.</p>
+<p>When you visit, this site and the services listed below collect standard usage information: the
+pages you view, how you arrived (for example a search, a link or an ad, including ad click identifiers),
+your device and browser type, your IP address and the approximate location it points to, and how you
+use each page, such as clicks, scrolling, time on the page, and the kind of input you use (mouse,
+touch screen or keyboard). Some of this is stored in cookies or similar browser storage, described below.</p>
+
+<h2>Nearest location phone number</h2>
+<p>To show the phone number of the Love Is Blinds location closest to you, the site looks up the
+approximate city your IP address points to through our host, Vercel, and uses it in your browser to
+choose a location and show the town you are near. This is not your precise location: the site never asks
+for your device's GPS. The result is kept in your browser's session storage until you close the tab,
+and we do not store it on a server or send it to any analytics or advertising service.</p>
 
 <h2>How we use it</h2>
 <ul>
 <li>To respond to your request, schedule your in-home consultation, prepare your quote, and install and
 service your window treatments</li>
+<li>To send your request to the location that serves your area and show you its phone number</li>
 <li>To understand how the site is used and improve it</li>
-<li>To measure whether our advertising leads to consultation requests</li>
+<li>To measure whether our advertising leads to calls and consultation requests</li>
 </ul>
 <p>We do not sell your personal information, and we do not rent or share it with anyone outside the
 business for their own marketing.</p>
 
 <h2>Services that process your information</h2>
 <ul>
-<li><strong>Formspree</strong> delivers consultation form submissions to us.</li>
-<li><strong>CallRail</strong> provides call tracking for the phone numbers shown on the site.</li>
-<li><strong>Venbit</strong> provides site analytics and the website chat assistant.</li>
+<li><strong>Formspree</strong> delivers consultation form submissions to us by email.</li>
+<li><strong>CallRail</strong> provides call tracking. Its script may replace the phone number on the page
+with a tracking number that rings the same location, and it stores cookies that connect a call to the
+visit and ad that led to it.</li>
+<li><strong>Venbit</strong> provides site analytics and the website chat assistant. Its script records the
+usage information described above, keeps a visitor ID in your browser, and reads the consultation form
+when you send it, including the contact details you entered, to record the request.</li>
 <li><strong>Google</strong> provides Google Analytics, Google Tag Manager, Google Ads conversion
-measurement, Google Fonts and the Google Maps embeds on our location pages.</li>
-<li><strong>Vercel</strong> hosts the site, keeps standard server logs such as IP addresses, and provides
-Vercel Web Analytics, which measures page views without cookies.</li>
+measurement, Google Fonts and the Google Maps embeds on our location pages. Your browser loads fonts and
+maps directly from Google, which receives your IP address when it does.</li>
+<li><strong>Vercel</strong> hosts the site, keeps standard server logs such as IP addresses, provides
+the approximate location used for the nearest location phone number, and provides Vercel Web Analytics,
+which measures page views without cookies.</li>
 </ul>
-<p>Each of these services handles data under its own privacy policy.</p>
+<p>These services receive information directly from your browser when a page loads. Some of them,
+including Google, may collect information about your activity on this site over time and across other
+websites. Each handles data under its own privacy policy.</p>
 
-<h2>Cookies and advertising</h2>
-<p>Google Analytics uses cookies to count visits and understand how the site is used. When you arrive
-from one of our Google ads, Google Ads stores an ad click identifier in a cookie so we can tell whether
-the ad led to a consultation request. Google Maps and other embeds may set their own cookies.</p>
-<p>You can block or delete cookies in your browser settings, opt out of Google Analytics with
-<a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a>, and
-manage ad personalization in <a href="https://myadcenter.google.com/" rel="noopener">Google's My Ad
-Center</a>.</p>
+<h2>Cookies and similar storage</h2>
+<ul>
+<li><strong>Google Analytics</strong> uses cookies to count visits and understand how the site is
+used.</li>
+<li><strong>Google Ads:</strong> when you arrive from one of our Google ads, an ad click identifier is
+stored in a cookie so we can tell whether the ad led to a call or consultation request.</li>
+<li><strong>CallRail</strong> uses cookies to remember how you arrived and keep showing the same tracking
+number during your visit.</li>
+<li><strong>Venbit</strong> stores a visitor ID and session details in your browser's storage.</li>
+<li><strong>This site</strong> keeps the nearest location result in session storage until you close the
+tab.</li>
+<li><strong>Google Maps</strong> and other embeds may set their own cookies.</li>
+</ul>
+<p>You can block or delete cookies and site storage in your browser settings, opt out of Google
+Analytics with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out
+add-on</a>, and manage ad personalization in <a href="https://myadcenter.google.com/"
+rel="noopener">Google's My Ad Center</a>.</p>
+
+<h2>Do Not Track and Global Privacy Control</h2>
+<p>This site does not currently change what it collects in response to Do Not Track or Global Privacy
+Control signals from your browser. You can still limit collection with the browser settings and
+opt-outs above, or contact us by phone instead of using the forms or chat.</p>
 
 <h2>Text messages</h2>
 <p>If you give us your mobile number and agree to receive text messages, we use it only to contact you
@@ -103,9 +142,10 @@ described in this policy and will not be shared with any third parties.</p>
 including warranty and service needs, and you can ask us to delete yours at any time.</p>
 
 <h2>Your choices</h2>
-<p>You can ask what information we hold about you, ask us to correct it, or ask us to delete it. Email
-<a href="mailto:{EMAIL}">{EMAIL}</a> or call <a href="tel:{TEL}">{PHONE}</a>. If you prefer not to use
-the forms, every page lists a phone number.</p>
+<p>You can ask what information we hold about you, ask us to correct it, or ask us to delete it,
+wherever you live. Email <a href="mailto:{EMAIL}">{EMAIL}</a> or call <a href="tel:{TEL}">{PHONE}</a>.
+We will not treat you differently for making a request. If you prefer not to use the forms, every page
+lists a phone number.</p>
 
 <h2>Security</h2>
 <p>We use reasonable measures to protect the information you send us, and the site is served only over
@@ -116,8 +156,9 @@ encrypted HTTPS. No method of transmission or storage is perfectly secure.</p>
 under 13.</p>
 
 <h2>Changes</h2>
-<p>When what the site collects changes, this page changes with it. This policy was last updated on
-{UPDATED}. See also our <a href="/terms-of-service">Terms of Service</a>.</p>
+<p>When what the site collects changes, this page changes with it, and the date below changes too.
+This policy was last updated on {PRIV_UPDATED}. See also our <a href="/terms-of-service">Terms of
+Service</a>.</p>
 
 <h2>Contact</h2>
 {CONTACT}"""
@@ -214,8 +255,8 @@ terms were last updated on {UPDATED}.</p>
 <h2>Contact</h2>
 {CONTACT}"""
 
-PRIV_DESC = ("What loveisblindstx.com collects, how it is used, the services that process it, "
-             "cookies, text messages, and how to ask us to delete your information.")
+PRIV_DESC = ("What loveisblindstx.com collects, how it is used, who processes it, cookies, "
+             "location, chat, calls and texts, and how to ask us to delete it.")
 TERMS_DESC = ("Terms for using loveisblindstx.com and how consultations, written quotes, orders, "
               "guarantees, calls and text messages work with Love Is Blinds Texas.")
 
@@ -234,13 +275,17 @@ def set_desc(t, desc):
     return t
 
 
-def main():
+def main(privacy_only=False):
     src = open("privacy-policy.html", encoding="utf-8").read()
     old_desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', src).group(1))
 
     priv = set_desc(set_prose(src, PRIVACY), PRIV_DESC)
     priv = priv.replace(json_str(old_desc), json_str(PRIV_DESC))
     open("privacy-policy.html", "w", encoding="utf-8").write(priv)
+    if privacy_only:
+        # Terms keep their own wording and date; a full run rewrites Terms from TERMS above.
+        print("legal: privacy policy rewritten (terms untouched)")
+        return
 
     terms = set_prose(src, TERMS)
     terms = set_desc(terms, TERMS_DESC).replace(json_str(old_desc), json_str(TERMS_DESC))
@@ -275,4 +320,5 @@ def json_str(s):
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(privacy_only="--privacy-only" in sys.argv)
